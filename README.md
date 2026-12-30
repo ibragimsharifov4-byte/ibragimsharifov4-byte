@@ -1,19 +1,15 @@
-# Hi, I'm Ibragim
+# Hi, I'm Ibragim 👋
 
-I build backend services in **C#** with **ASP.NET Core** and **PostgreSQL**. I'm working on [KitobX](https://github.com/ibragimsharifov4-byte/KitobX), a marketplace where readers can find, buy and exchange books.
+**Junior .NET Backend Developer**
 
-## Selected projects
+I build REST APIs with C# and ASP.NET Core. I enjoy designing database schemas, writing SQL queries and making sure users can only access the data they're allowed to see.
 
-| Project | What to look for |
-| --- | --- |
-| [KitobX](https://github.com/ibragimsharifov4-byte/KitobX) | Book listings, chat history, scheduled reminders and integration tests with PostgreSQL. |
-| [SomonTj](https://github.com/ibragimsharifov4-byte/SomonTj) | A classifieds API with filters, pagination and JWT authentication. |
-| [EventBooking Platform](https://github.com/ibragimsharifov4-byte/EventBooking-Platform) | A relational model for venues, events, ticket types and orders. |
+## My tech stack
 
-## Tools I use
-
-- **APIs** · ASP.NET Core Web API, Identity, Swagger
+- **Backend** · C#, ASP.NET Core, Identity, JWT
 - **Data** · PostgreSQL, Entity Framework Core, Dapper
-- **Testing and development** · xUnit, Docker Compose, Git
+- **Testing and tools** · xUnit, Swagger, Docker, Git
 
-I'm learning how to keep database updates consistent when several requests arrive at once.
+## What I'm learning
+
+I'm practicing unit testing and learning how to keep data consistent when multiple requests arrive at once. I'm also exploring JavaScript and React to understand how frontend apps use my APIs.
